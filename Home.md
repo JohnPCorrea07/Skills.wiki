@@ -6,5 +6,5 @@ Welcome to the Skills wiki!
 
  Expect to learn : Java in gneral
 
- Concerns: leraning java  
+ Concerns: learning java  
  
